@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/parent_wood_abstract_wallpaper"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- الشريط العلوي: اسم الواجهة (مختار) + التاريخ الهجري + الساعة + أزرار التحكم -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_parent_glass_panel"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="10dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="14dp"
+            android:text="مختار"
+            android:textColor="#F8FAFC"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvHijriDate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text=""
+            android:textColor="#FDE68A"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvParentClock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="20dp"
+            android:text="00:00"
+            android:textColor="#FBBF24"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnReorderMode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/bg_pin_button"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:text="ترتيب البرامج"
+            android:textColor="#F8FAFC" />
+
+        <Button
+            android:id="@+id/btnSleepSettings"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/bg_pin_button"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:text="مؤقت السبات"
+            android:textColor="#F8FAFC" />
+
+        <Button
+            android:id="@+id/btnPrayerAndPin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/bg_pin_button"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:text="الصلاة والـ PIN"
+            android:textColor="#F8FAFC" />
+
+        <Button
+            android:id="@+id/btnBackToKids"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_pin_button"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:text="إيمان وحياة"
+            android:textColor="#38BDF8" />
+    </LinearLayout>
+
+    <!-- ويدجت مواقيت الصلاة وحالة السبات -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:background="@drawable/bg_parent_glass_panel"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="14dp">
+
+        <TextView
+            android:id="@+id/tvPrayerCity"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="20dp"
+            android:text="مواقيت الصلاة"
+            android:textColor="#FDE68A"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView android:id="@+id/tvFajrTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="14dp" android:textColor="#FFFFFF" android:text="الفجر --:--" />
+        <TextView android:id="@+id/tvDhuhrTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="14dp" android:textColor="#FFFFFF" android:text="الظهر --:--" />
+        <TextView android:id="@+id/tvAsrTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="14dp" android:textColor="#FFFFFF" android:text="العصر --:--" />
+        <TextView android:id="@+id/tvMaghribTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="14dp" android:textColor="#FFFFFF" android:text="المغرب --:--" />
+        <TextView android:id="@+id/tvIshaTime" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#FFFFFF" android:text="العشاء --:--" />
+
+        <TextView
+            android:id="@+id/tvSleepSummary"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="السبات التلقائي: معطل"
+            android:textColor="#FBBF24"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- شبكة تطبيقات النظام القابلة للترتيب بحرية -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvParentApps"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:layout_weight="1" />
+</LinearLayout>

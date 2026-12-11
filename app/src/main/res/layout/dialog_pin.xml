@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="340dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_pin_dialog"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="18dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="أدخل رمز دخول مختار"
+        android:textColor="#F8FAFC"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvPinDots"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="12dp"
+        android:text="○ ○ ○ ○"
+        android:textColor="#FBBF24"
+        android:textSize="24sp" />
+
+    <GridLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:columnCount="3">
+
+        <Button android:id="@+id/btnPin1" android:layout_width="82dp" android:layout_height="46dp" android:layout_margin="3dp" android:background="@drawable/bg_pin_button" android:textColor="#FFFFFF" android:text="1" />
+        <Button android:id="@+id/btnPin2" android:layout_width="82dp" android:layout_height="46dp" android:layout_margin="3dp" android:background="@drawable/bg_pin_button" android:textColor="#FFFFFF" android:text="2" />
+        <Button android:id="@+id/btnPin3" android:layout_width="82dp" android:layout_height="46dp" android:layout_margin="3dp" android:background="@drawable/bg_pin_button" android:textColor="#FFFFFF" android:text="3" />
+        <Button android:id="@+id/btnPin4" android:layout_width="82dp" android:layout_height="46dp" android:layout_margin="3dp" android:background="@drawable/bg_pin_button" android:textColor="#FFFFFF" android:text="4" />
+        <Button android:id="@+id/btnPin5" android:layout_width="82dp" android:layout_height="46dp" android:layout_margin="3dp" android:background="@drawable/bg_pin_button" android:textColor="#FFFFFF" android:text="5" />
+        <Button android:id="@+id/btnPin6" android:layout_width="82dp" android:layout_height="46dp" android:layout_margin="3dp" android:background="@drawable/bg_pin_button" android:textColor="#FFFFFF" android:text="6" />
+        <Button android:id="@+id/btnPin7" android:layout_width="82dp" android:layout_height="46dp" android:layout_margin="3dp" android:background="@drawable/bg_pin_button" android:textColor="#FFFFFF" android:text="7" />
+        <Button android:id="@+id/btnPin8" android:layout_width="82dp" android:layout_height="46dp" android:layout_margin="3dp" android:background="@drawable/bg_pin_button" android:textColor="#FFFFFF" android:text="8" />
+        <Button android:id="@+id/btnPin9" android:layout_width="82dp" android:layout_height="46dp" android:layout_margin="3dp" android:background="@drawable/bg_pin_button" android:textColor="#FFFFFF" android:text="9" />
+        <Button android:id="@+id/btnPinClear" android:layout_width="82dp" android:layout_height="46dp" android:layout_margin="3dp" android:background="@drawable/bg_pin_button" android:textColor="#FBBF24" android:text="مسح" />
+        <Button android:id="@+id/btnPin0" android:layout_width="82dp" android:layout_height="46dp" android:layout_margin="3dp" android:background="@drawable/bg_pin_button" android:textColor="#FFFFFF" android:text="0" />
+        <Button android:id="@+id/btnPinCancel" android:layout_width="82dp" android:layout_height="46dp" android:layout_margin="3dp" android:background="@drawable/bg_pin_button" android:textColor="#FDA4AF" android:text="إلغاء" />
+    </GridLayout>
+</LinearLayout>
